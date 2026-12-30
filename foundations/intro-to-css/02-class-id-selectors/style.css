@@ -1,4 +1,9 @@
-/* Add CSS Styling */.odd-number {
+/* Add CSS Styling */
+.odd-number {
 	background-color: hsl(0, 100%, 74%, 0.6);
 	font-family: "Verdana", "DejaVu Sans", sans-serif;
+}
+#second {
+	color: #0000ff;
+	font-size: 36px;
 }
